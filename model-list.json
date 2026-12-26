@@ -103,7 +103,7 @@
         "480p",
         "1080p"
       ],
-      "defaultResolution": "480p",
+      "defaultResolution": "1080p",
       "poyo": {
         "model": "kling-4.5-preview",
         "modes": [
